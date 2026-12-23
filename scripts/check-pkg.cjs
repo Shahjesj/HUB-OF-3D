@@ -1,0 +1,2 @@
+const m = require('png-to-ico');
+console.log(typeof m, Object.keys(m));

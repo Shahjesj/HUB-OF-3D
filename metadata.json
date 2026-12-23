@@ -1,0 +1,6 @@
+{
+  "name": "Animera Motion Studio",
+  "description": "Create, refine, and animate motion graphics, logos, 2D & 3D vector map flyovers, and UI animations with custom AI provider keys, rich vector logo library, and multi-project persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

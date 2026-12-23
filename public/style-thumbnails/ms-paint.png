@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270">
+  <!-- MS Paint White Canvas -->
+  <rect width="480" height="270" fill="#ffffff"/>
+  
+  <!-- Grid Lines (Subtle) -->
+  <defs>
+    <pattern id="paintGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#f0f0f0" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="270" fill="url(#paintGrid)"/>
+
+  <!-- Quirky hand-drawn stick figure in MS Paint style -->
+  <!-- Head circle (rough) -->
+  <circle cx="120" cy="90" r="38" fill="#ffeaa7" stroke="#000000" stroke-width="5"/>
+  <!-- MS Paint Eyes -->
+  <circle cx="106" cy="85" r="4" fill="#000000"/>
+  <circle cx="134" cy="85" r="4" fill="#000000"/>
+  <!-- Smile -->
+  <path d="M 106 105 Q 120 120 134 105" fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+  <!-- Stick Body -->
+  <line x1="120" y1="128" x2="120" y2="195" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+  <!-- Arms with bucket-fill red shirt -->
+  <rect x="95" y="132" width="50" height="40" fill="#ff7675" stroke="#000000" stroke-width="4"/>
+  <line x1="95" y1="140" x2="60" y2="170" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+  <line x1="145" y1="140" x2="190" y2="120" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+  <!-- Legs -->
+  <line x1="120" y1="195" x2="90" y2="245" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+  <line x1="120" y1="195" x2="150" y2="245" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Thick MS Paint Arrow -->
+  <path d="M 210 130 L 290 90 L 290 115 L 370 115 L 370 145 L 290 145 L 290 170 Z" fill="#0984e3" stroke="#000000" stroke-width="4"/>
+
+  <!-- Comic Text Bubble -->
+  <ellipse cx="370" cy="65" rx="80" ry="35" fill="#55efc4" stroke="#000000" stroke-width="4"/>
+  <text x="325" y="72" font-family="'Comic Sans MS', cursive, sans-serif" font-size="20" font-weight="bold" fill="#000000">SO THIS!</text>
+</svg>

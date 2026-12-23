@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "include": [
+    "src"
+  ],
+  "exclude": [
+    "node_modules",
+    "remotion",
+    "tests",
+    "src/remotion",
+    "src/GeneratorScreen.tsx",
+    "src/exportUtils.ts",
+    "src/soundEffects.ts",
+    "src/components/EventSimulator.tsx",
+    "src/components/ReportsPanel.tsx",
+    "src/components/SitesConfig.tsx",
+    "src/components/layout",
+    "src/components/timeline",
+    "src/components/workspace",
+    "src/store/useEditorStore.ts",
+    "src/lib/utils.ts"
+  ]
+}

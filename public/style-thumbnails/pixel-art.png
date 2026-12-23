@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270">
+  <defs>
+    <style>
+      .p { shape-rendering: crispEdges; }
+    </style>
+  </defs>
+  <rect width="480" height="270" fill="#0d1b2a"/>
+  <!-- Moon -->
+  <rect x="360" y="30" width="50" height="50" fill="#f4d35e" class="p"/>
+  <rect x="390" y="30" width="30" height="50" fill="#0d1b2a" class="p"/>
+  <!-- Stars -->
+  <rect x="40" y="40" width="8" height="8" fill="#e0e1dd" class="p"/>
+  <rect x="120" y="60" width="6" height="6" fill="#e0e1dd" class="p"/>
+  <rect x="220" y="30" width="8" height="8" fill="#e0e1dd" class="p"/>
+  <rect x="300" y="70" width="6" height="6" fill="#e0e1dd" class="p"/>
+  <!-- Mountains -->
+  <polygon points="0,210 80,130 160,210" fill="#1b263b"/>
+  <polygon points="120,210 220,100 320,210" fill="#24344d"/>
+  <polygon points="260,210 370,120 480,210" fill="#1b263b"/>
+  <!-- Ground -->
+  <rect x="0" y="210" width="480" height="60" fill="#2d6a4f" class="p"/>
+  <rect x="0" y="210" width="480" height="8" fill="#52b788" class="p"/>
+  <!-- Pixel Character -->
+  <!-- Head -->
+  <rect x="140" y="148" width="28" height="26" fill="#ffb703" class="p"/>
+  <rect x="144" y="154" width="6" height="8" fill="#023047" class="p"/>
+  <rect x="156" y="154" width="6" height="8" fill="#023047" class="p"/>
+  <!-- Hat -->
+  <rect x="136" y="140" width="36" height="10" fill="#d62828" class="p"/>
+  <rect x="142" y="132" width="24" height="10" fill="#d62828" class="p"/>
+  <!-- Torso -->
+  <rect x="138" y="174" width="32" height="22" fill="#023047" class="p"/>
+  <rect x="148" y="174" width="12" height="22" fill="#d62828" class="p"/>
+  <!-- Legs -->
+  <rect x="140" y="196" width="10" height="16" fill="#003049" class="p"/>
+  <rect x="158" y="196" width="10" height="16" fill="#003049" class="p"/>
+  <!-- Boots -->
+  <rect x="138" y="208" width="14" height="6" fill="#78350f" class="p"/>
+  <rect x="158" y="208" width="14" height="6" fill="#78350f" class="p"/>
+  <!-- Pixel Coin -->
+  <rect x="240" y="140" width="20" height="24" fill="#fbbf24" class="p"/>
+  <rect x="244" y="144" width="12" height="16" fill="#f59e0b" class="p"/>
+  <!-- Scanlines overlay -->
+  <line x1="0" y1="0" x2="480" y2="0" stroke="rgba(0,0,0,0.2)" stroke-width="2"/>
+</svg>

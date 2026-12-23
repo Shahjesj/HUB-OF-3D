@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270">
+  <!-- Dark Newsprint Background -->
+  <rect width="480" height="270" fill="#121214"/>
+  
+  <!-- Halftone / Dot Grid -->
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.5" fill="#26262a"/>
+  </pattern>
+  <rect width="480" height="270" fill="url(#dots)"/>
+
+  <!-- Angled Paper Cutout -->
+  <polygon points="30,20 280,35 260,180 15,160" fill="#facc15" stroke="#000" stroke-width="4"/>
+  
+  <!-- Bold Headline Text in Cutout -->
+  <text x="35" y="80" font-family="'Impact', 'Arial Black', sans-serif" font-size="44" fill="#000000" font-weight="900" transform="rotate(3 35 80)">THE REAL</text>
+  <text x="40" y="135" font-family="'Impact', 'Arial Black', sans-serif" font-size="52" fill="#000000" font-weight="900" transform="rotate(3 40 135)">REASON</text>
+
+  <!-- Red Accent Box -->
+  <rect x="240" y="110" width="210" height="65" fill="#ef4444" stroke="#000" stroke-width="3" transform="rotate(-4 240 110)"/>
+  <text x="250" y="152" font-family="'Helvetica Neue', sans-serif" font-size="28" font-weight="900" fill="#ffffff" letter-spacing="1" transform="rotate(-4 250 152)">EXPLAINED</text>
+
+  <!-- Data Bar Chart snippet -->
+  <g transform="translate(300, 30)">
+    <rect x="0" y="40" width="20" height="30" fill="#38bdf8"/>
+    <rect x="26" y="20" width="20" height="50" fill="#38bdf8"/>
+    <rect x="52" y="5" width="20" height="65" fill="#facc15"/>
+    <rect x="78" y="28" width="20" height="42" fill="#38bdf8"/>
+    <line x1="-5" y1="70" x2="105" y2="70" stroke="#71717a" stroke-width="2"/>
+  </g>
+
+  <!-- Highlight Yellow Marker Stroke -->
+  <rect x="30" y="210" width="360" height="26" fill="#facc15" opacity="0.9"/>
+  <text x="40" y="230" font-family="monospace" font-size="16" font-weight="bold" fill="#000">DATA ANALYSIS &bull; 2026 EDITION</text>
+</svg>

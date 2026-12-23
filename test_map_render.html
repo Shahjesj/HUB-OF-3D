@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <style>
+    html, body { margin:0; padding:0; width:1080px; height:1920px; overflow:hidden; background:#000; }
+    #map { width:100%; height:100%; }
+    #marker { position:absolute; width:40px; height:40px; background:yellow; border-radius:50%; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <div id="marker"></div>
+  <script>
+    const map = new maplibregl.Map({
+      container: 'map',
+      style: 'https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json',
+      center: [141.35, 43.06],
+      zoom: 6,
+      interactive: false,
+      attributionControl: false
+    });
+    window._animeraMap = map;
+    let marker = document.getElementById('marker');
+    window._animeraTimelineController = {
+      isReady: () => map.loaded(),
+      waitForReady: () => new Promise(res => {
+        if (map.loaded()) { res(); return; }
+        map.once('load', () => res());
+        setTimeout(res, 8000);
+      }),
+      seek: (t) => {
+        // Move marker and map center over time
+        const lng = 141.35 - t * 0.5;
+        const lat = 43.06 - t * 0.3;
+        map.jumpTo({ center: [lng, lat], zoom: 6 + t * 0.2 });
+        marker.style.left = (200 + t * 80) + 'px';
+        marker.style.top = (400 + t * 60) + 'px';
+      }
+    };
+  </script>
+</body>
+</html>
